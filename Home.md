@@ -24,7 +24,7 @@ The documentation lives in the repository. **This wiki is only an index.**
 | [Security policy](https://github.com/NemoNobody/velruna/blob/master/SECURITY.md) | reporting vulnerabilities, secret guard, plaintext-by-design scope |
 | [Changelog](https://github.com/NemoNobody/velruna/blob/master/CHANGELOG.md) | release notes |
 | [Contributing](https://github.com/NemoNobody/velruna/blob/master/CONTRIBUTING.md) | ground rules, development, pull requests, releases |
-| [License](https://github.com/NemoNobody/velruna/blob/master/LICENSE) | GPL-3.0 |
+| [License](https://github.com/NemoNobody/velruna/blob/master/LICENSE) | Apache-2.0 |
 | [Code of Conduct](https://github.com/NemoNobody/velruna/blob/master/CODE_OF_CONDUCT.md) | Contributor Covenant 2.1 |
 
 ## Ask, suggest, show
